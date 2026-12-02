@@ -14,7 +14,7 @@ export const profil = {
     dn: 'cn=Maxence Français,ou=Cybersécurité,o=INSA Hauts-de-France',
     attributs: [
         { cle: 'objectif', valeur: 'stage de fin d’études, 20 semaines minimum, dès mars 2027', disponible: true },
-        { cle: 'domaines', valeur: 'IAM et Active Directory, défense des SI, développement sécurisé' },
+        { cle: 'domaines', valeur: 'GRC, IAM et Active Directory, pentest, threat intelligence, SOC' },
         { cle: 'experience', valeur: '2 stages en DSI, Groupe AHNAC (secteur hospitalier)' },
         { cle: 'formation', valeur: 'Master Cybersécurité – Défense des SI, INSA Hauts-de-France' },
         { cle: 'localisation', valeur: 'Hauts-de-France (62), permis B' },
